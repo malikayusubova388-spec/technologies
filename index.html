@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Dev Technologies</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #cfe3ea;
+}
+
+.container {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 40px;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left {
+  width: 40%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.left img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.right {
+  width: 55%;
+  position: relative;
+}
+
+.monitor {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.code-box {
+  position: absolute;
+  background: #1e3a5f;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  top: 30%;
+  left: 20%;
+  width: 50%;
+}
+
+.code-box small {
+  display: block;
+  margin: 5px 0;
+}
+
+@media(max-width: 900px) {
+  .content {
+    flex-direction: column;
+  }
+  .left, .right {
+    width: 100%;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="logo">⚡ CodesOrbit</div>
+  <div class="title">WEB DEVELOPMENT TECHNOLOGIES</div>
+
+  <div class="content">
+    <div class="left">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" alt="node">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919851.png" alt="react">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919836.png" alt="angular">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919830.png" alt="python">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919853.png" alt="django">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919832.png" alt="js">
+    </div>
+
+    <div class="right">
+      <img class="monitor" src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="monitor">
+      <div class="code-box">
+        <small>&lt;html&gt;</small>
+        <small>&lt;body&gt;</small>
+        <small>&lt;h1&gt;Hello&lt;/h1&gt;</small>
+        <small>&lt;/body&gt;</small>
+        <small>&lt;/html&gt;</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
